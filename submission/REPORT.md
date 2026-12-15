@@ -38,13 +38,13 @@
 
 | Nhãn | Bản v0 | Sau lần sửa 1 | Bản cuối |
 |---|---|---|---|
-| SENSE | _(điền)_ | _(điền)_ | _(điền)_ |
-| CONTRACT | _(điền)_ | _(điền)_ | _(điền)_ |
-| KNOW | _(điền)_ | _(điền)_ | _(điền)_ |
-| DECIDE | _(điền)_ | _(điền)_ | _(điền)_ |
-| ACT | _(điền)_ | _(điền)_ | _(điền)_ |
+| SENSE | 33 | _(điền)_ | _(điền)_ |
+| CONTRACT | 3 | _(điền)_ | _(điền)_ |
+| KNOW | 12 | _(điền)_ | _(điền)_ |
+| DECIDE | 16 | _(điền)_ | _(điền)_ |
+| ACT | 3 | _(điền)_ | _(điền)_ |
 
-- `first_fix` của bản v0 = _(điền)_. Nhóm có theo không, vì sao: _(điền)_
+- `first_fix` của bản v0 = `SENSE` (`33 / 1 = 33.0`, cao nhất so với `KNOW = 12/2 = 6.0`, `DECIDE = 16/3 = 5.33`, `CONTRACT = 3/1 = 3.0`, `ACT = 3/1 = 3.0`). Nhóm có theo không, vì sao: Có, vì `SENSE` vừa có tỷ lệ lỗi/chi phí cao nhất vừa đứng đầu chuỗi dữ liệu (nếu không sửa `SENSE`, các lỗi `KNOW`/`DECIDE`/`ACT` phía sau ở những ca đọc sai mã đơn sẽ bị che khuất).
 - Một lỗi bị lỗi phía trước che, chỉ lộ ra sau khi sửa: _(điền)_
 
 ## 5. Sửa lỗi và so có cặp (CP4)
