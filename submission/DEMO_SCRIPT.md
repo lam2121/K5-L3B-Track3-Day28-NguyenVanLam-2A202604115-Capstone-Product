@@ -29,4 +29,4 @@ python evaluate.py
 
 ## Video dự phòng
 
-- Chưa quay video dự phòng (sẽ tự quay màn hình nhịp 2 chạy live `C-007` và nhịp 3 ca bị chặn `C-004` ≤ 6 phút trước buổi Demo Day và cập nhật link vào mục này).
+- Không có video dự phòng (bài cá nhân không quay video; chạy demo trực tiếp trên terminal theo kịch bản 5 nhịp ở trên cho ca live `C-007` và ca bị chặn `C-004`).
