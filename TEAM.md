@@ -1,11 +1,11 @@
 # Thành viên và phân công · Day 28 Track 3
 
-- Tên nhóm:
-- Mã nhóm (ghi giống hệt trong `TEAM.txt`):
+- Tên nhóm: Nguyễn Văn Lâm (Cá nhân - MSHV 2A202604115)
+- Mã nhóm (ghi giống hệt trong `TEAM.txt`): 2A202604115
 
 | Họ và tên | MSHV | Vai | Phần việc |
 | --- | --- | --- | --- |
-| | | | |
+| Nguyễn Văn Lâm | 04115 | P1 | Làm cá nhân toàn bộ CP0–CP6 (kiêm P1–P5, MSHV 2A202604115) |
 
 | Mã | Vai | Dẫn chặng | Việc chính |
 | --- | --- | --- | --- |
